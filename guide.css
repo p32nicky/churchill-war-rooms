@@ -150,8 +150,16 @@ html.translated-ltr .langbtn,html.translated-rtl .langbtn{font-size:.7rem;paddin
 /* ---- Recommended Reading as a fixed LEFT sidebar on desktop (inline on mobile) ---- */
 .cwr-books{background:#141413;border:1px solid rgba(233,227,212,.18);border-left:3px solid var(--amber,#e8a300);padding:18px 22px;margin:26px 0;border-radius:4px}
 @media(min-width:1440px){
-  .cwr-books{position:fixed;left:18px;top:88px;width:240px;max-height:calc(100vh - 108px);overflow-y:auto;margin:0;z-index:60}
-  .cwr-books ul{line-height:1.6}
+  .cwr-books{position:fixed;left:18px;top:86px;width:252px;max-height:calc(100vh - 104px);overflow-y:auto;margin:0;z-index:60;padding:20px 20px 14px;border-left-width:4px}
+  .cwr-books h3{font-size:.95rem !important;line-height:1.3 !important;color:#f3efe6 !important;margin:0 0 12px !important}
+  .cwr-books > p:first-of-type{display:none !important}
+  .cwr-books ul{list-style:none !important;margin:0 !important;padding:0 !important;line-height:1.3 !important}
+  .cwr-books li{padding:11px 0 !important;border-top:1px solid rgba(233,227,212,.12) !important}
+  .cwr-books li:first-child{border-top:none !important}
+  .cwr-books li a{text-decoration:none !important;color:#9a9384 !important;font-size:.77rem !important;display:block}
+  .cwr-books li a b{display:block;color:#f3efe6 !important;font-size:.88rem;font-weight:600;margin-bottom:2px;line-height:1.25}
+  .cwr-books li a:hover b{color:#e8a300 !important}
+  .cwr-books > p:last-of-type{margin-top:12px !important;padding-top:10px;border-top:1px solid rgba(233,227,212,.1);font-size:.72rem !important}
 }
 
 /* ---- desktop exit-intent popup ---- */
