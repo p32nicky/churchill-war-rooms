@@ -122,7 +122,7 @@
   </ul>
 
 <!--cwr-books-->
-  <div class="books" style="background:#141413;border:1px solid rgba(233,227,212,.18);border-left:3px solid var(--amber,#e8a300);padding:18px 22px;margin:26px 0;border-radius:4px">
+  <div class="cwr-books">
     <h3 style="margin:0 0 6px">Recommended Reading: Churchill &amp; the Second World War</h3>
     <p style="margin:0 0 10px;color:#c9c2b0;font-size:.95rem">The books worth your time before (or after) a visit &mdash; from Churchill&#x27;s own history of the war to the best modern biographies.</p>
     <ul style="margin:0;padding-left:1.1em;line-height:1.85">
@@ -190,5 +190,28 @@
   </div>
 </aside>
 <a class="cwr-mobile-cta" href="https://www.viator.com/tours/London/By-So-Many-To-So-Few-A-Westminster-in-WW2-Walking-Tour/d737-278452P5?pid=P00195940&mcid=42383&medium=link&target_lander=NONE&cm=web_mobile" target="_blank" rel="noopener sponsored"><span>&#127903;</span> Book the Westminster WWII Tour &rarr;</a>
+<div id="cwr-exit" class="cwr-exit-overlay" hidden>
+  <div class="cwr-exit-modal" role="dialog" aria-label="Before you go">
+    <button class="cwr-exit-x" aria-label="Close">&times;</button>
+    <span class="cwr-exit-eyebrow">Before you go</span>
+    <h3>See Churchill&#x27;s wartime London in person</h3>
+    <p>A small-group Westminster WWII walking tour of the streets and sites where Churchill led the war &mdash; with free cancellation.</p>
+    <a class="cwr-exit-btn" href="https://www.viator.com/tours/London/By-So-Many-To-So-Few-A-Westminster-in-WW2-Walking-Tour/d737-278452P5?pid=P00195940&mcid=42383&medium=link&target_lander=NONE&cm=web_exit" target="_blank" rel="noopener sponsored">See Dates &amp; Prices &rarr;</a>
+    <button class="cwr-exit-dismiss">No thanks</button>
+  </div>
+</div>
+<script>
+(function(){
+  if(window.innerWidth<1024)return;
+  var o=document.getElementById('cwr-exit');if(!o)return;
+  function shown(){try{return sessionStorage.getItem('cwrExit')}catch(e){return 0}}
+  function show(){if(shown())return;o.hidden=false;try{sessionStorage.setItem('cwrExit','1')}catch(e){}}
+  function hide(){o.hidden=true;}
+  document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0)show();});
+  o.addEventListener('click',function(e){if(e.target===o)hide();});
+  o.querySelector('.cwr-exit-x').addEventListener('click',hide);
+  o.querySelector('.cwr-exit-dismiss').addEventListener('click',hide);
+})();
+</script>
 </body>
 </html>
