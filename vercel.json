@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/ads.txt",
+      "destination": "https://srv.adstxtmanager.com/19390/churchillwarroomstours.com",
+      "statusCode": 301
+    },
+    {
       "source": "/guides/an-evening-in-westminster-after-the-war-rooms",
       "destination": "/guides/what-to-do-after-the-churchill-war-rooms-in-the-evening",
       "permanent": true
